@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Aman", "age": 20, "course": "BCA" },
+  { "id": 2, "name": "Simran", "age": 21, "course": "BBA" },
+  { "id": 3, "name": "Raj", "age": 22, "course": "MCA" },
+  { "id": 4, "name": "Neha", "age": 19, "course": "BSc" }
+]
